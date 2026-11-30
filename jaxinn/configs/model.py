@@ -28,6 +28,7 @@ from .scheduler import LearningRateSchedulerUnion
 from .initializer import Initializer
 
 
+@dataclass
 class LayerNorm(Base):
     norm_type: Literal['layer', 'group', 'rms', 'batch'] | None = None
     norm_where: Literal['all', 'input', 'output', 'first', 'last'] | None = None
