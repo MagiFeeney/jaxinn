@@ -106,7 +106,7 @@ uv run jaxinn/main.py --num_seeds 5 --logger.log_dir "results/gymnasium/Boxing-v
 - [Dreamer](https://arxiv.org/pdf/1912.01603)
 - [DreamerV2](https://arxiv.org/pdf/2010.02193)
 
-### Model-based RL
+### Model-free RL
 - [PPO](https://arxiv.org/pdf/1707.06347)
 - [SAC](https://arxiv.org/pdf/1801.01290)
 
